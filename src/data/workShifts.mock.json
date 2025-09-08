@@ -1,0 +1,6 @@
+[
+  { "id": "shift-1", "name": "Ca sáng", "startTime": "06:00", "endTime": "14:00" },
+  { "id": "shift-2", "name": "Ca chiều", "startTime": "14:00", "endTime": "22:00" },
+  { "id": "shift-3", "name": "Ca đêm", "startTime": "22:00", "endTime": "06:00" }
+]
+

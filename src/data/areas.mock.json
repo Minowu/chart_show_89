@@ -1,0 +1,27 @@
+[
+  {
+    "id": "area-1",
+    "name": "Khu vực A - Sản xuất",
+    "amrs": [
+      { "id": "amr-1", "serialNumber": "AMR001", "name": "Robot A1", "areaId": "area-1" },
+      { "id": "amr-2", "serialNumber": "AMR002", "name": "Robot A2", "areaId": "area-1" },
+      { "id": "amr-3", "serialNumber": "AMR003", "name": "Robot A3", "areaId": "area-1" }
+    ]
+  },
+  {
+    "id": "area-2",
+    "name": "Khu vực B - Kho hàng",
+    "amrs": [
+      { "id": "amr-4", "serialNumber": "AMR004", "name": "Robot B1", "areaId": "area-2" },
+      { "id": "amr-5", "serialNumber": "AMR005", "name": "Robot B2", "areaId": "area-2" }
+    ]
+  },
+  {
+    "id": "area-3",
+    "name": "Khu vực C - Đóng gói",
+    "amrs": [
+      { "id": "amr-6", "serialNumber": "AMR006", "name": "Robot C1", "areaId": "area-3" }
+    ]
+  }
+]
+

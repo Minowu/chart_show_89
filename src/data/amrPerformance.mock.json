@@ -1,0 +1,39 @@
+[
+  {
+    "serialNumber": "AMR001",
+    "loadedTime": 65,
+    "unloadedTime": 35,
+    "totalActiveTime": 82,
+    "totalInactiveTime": 18,
+    "maintenanceTime": 10,
+    "repairTime": 4
+  },
+  {
+    "serialNumber": "AMR002",
+    "loadedTime": 52,
+    "unloadedTime": 48,
+    "totalActiveTime": 75,
+    "totalInactiveTime": 25,
+    "maintenanceTime": 8,
+    "repairTime": 6
+  },
+  {
+    "serialNumber": "AMR003",
+    "loadedTime": 70,
+    "unloadedTime": 30,
+    "totalActiveTime": 88,
+    "totalInactiveTime": 12,
+    "maintenanceTime": 5,
+    "repairTime": 3
+  },
+  {
+    "serialNumber": "AMR004",
+    "loadedTime": 40,
+    "unloadedTime": 60,
+    "totalActiveTime": 62,
+    "totalInactiveTime": 38,
+    "maintenanceTime": 14,
+    "repairTime": 7
+  }
+]
+
